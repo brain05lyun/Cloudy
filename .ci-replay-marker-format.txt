@@ -1,0 +1,3 @@
+# CI replay marker for format/spotless
+feature_branch: replay-d1484cc8
+workflow: .github/workflows/android.yml
